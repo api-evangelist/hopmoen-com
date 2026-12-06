@@ -1,0 +1,29 @@
+aid: hopmoen-com
+name: Hopmoen
+description: 'Hopmoen is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/hopmoen-com/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-06'
+modified: '2026-12-06'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://hopmoen.com
+- type: Documentation
+  url: https://docs.hopmoen.com/api/
+x-submission-notes: 'OpenAPI: https://docs.hopmoen.com/openapi.json API docs: https://docs.hopmoen.com/api/
+  Base URL: https://app.hopmoen.com/v1 Website: https://hopmoen.com Contact: [redacted] MCP server: https://app.hopmoen.com/mcp
+  (setup: https://docs.hopmoen.com/mcp/) Short description: Hopmoen is a searchabl'
+x-submission-probe: 2026-12-06 root 200 14904, invented path 404, docs 200
